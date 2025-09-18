@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Updater</title>
+  <style>
+    #box {
+      border: 2px solid black;
+      padding: 20px;
+      width: 300px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Change Text Color and Border Width</h2>
+  <label>R: <input id="r" type="number" min="0" max="255"></label>
+  <label>G: <input id="g" type="number" min="0" max="255"></label>
+  <label>B: <input id="b" type="number" min="0" max="255"></label>
+  <label>Border Width: <input id="border" type="number" min="1"></label>
+  <button onclick="updateStyle()">Update</button>
+
+  <p id="box">This is some sample text.</p>
+
+  <script>
+    function updateStyle() {
+      const r = document.getElementById("r").value;
+      const g = document.getElementById("g").value;
+      const b = document.getElementById("b").value;
+      const border = document.getElementById("border").value;
+      const box = document.getElementById("box");
+
+      box.style.color = `rgb(${r}, ${g}, ${b})`;
+      box.style.borderWidth = `${border}px`;
+    }
+  </script>
+</body>
+</html>

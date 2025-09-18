@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Password Checker</title>
+</head>
+<body>
+  <h2>Enter your password twice</h2>
+  <input type="password" id="pass1" placeholder="Password"><br>
+  <input type="password" id="pass2" placeholder="Repeat Password"><br>
+  <button onclick="checkPassword()">Check</button>
+
+  <script>
+    function checkPassword() {
+      const p1 = document.getElementById("pass1").value;
+      const p2 = document.getElementById("pass2").value;
+
+      if (p1.length < 8) {
+        alert("Password must be at least 8 characters.");
+      } else if (p1 !== p2) {
+        alert("Passwords do not match.");
+      } else {
+        alert("Passwords match!");
+      }
+    }
+  </script>
+</body>
+</html>
